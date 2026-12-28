@@ -1,23 +1,39 @@
 # 02 · Context Alignment
 
-**02-context-alignment** checks the actual work against my original requests and corrections. It shows me what passed, what failed and what it couldn’t verify. I can read the findings before I ask for changes.
+<img src="https://raw.githubusercontent.com/adrienbeyk/awesome-skills/main/images/verbatim.png" alt="Two hands passing a key marked Verbatim" align="right" width="32%">
 
-[Download 02-context-alignment.zip](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/02-context-alignment.zip) · [Read the instructions](SKILL.md) · [Adrien Beyk’s AWESOME SKILLS](https://github.com/adrienbeyk/awesome-skills)
+A skill for **Claude Code** and **Codex** that checks the work against your original requests. It shows what passed, what failed and what it couldn’t verify.
 
-## Try it
+I put a correction halfway through a chat. Did it reach the next agent?
 
-Unzip the download. Copy the `02-context-alignment` folder into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex. Open a new session.
+**[Download ZIP](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/02-context-alignment.zip)** · [Read the skill](SKILL.md) · [All six skills](https://github.com/adrienbeyk/awesome-skills)
+
+## Install
+
+From your project folder, run this with Node.js 22.20 or newer.
+
+```sh
+npx skills add adrienbeyk/02-context-alignment
+```
+
+Or unzip the download and copy the `02-context-alignment` folder into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex.
+
+## Try it in a new chat
 
 **Claude Code**
 
-> /02-context-alignment Run a task. Put my original message next to what the background agent received. Show me every difference.
+```text
+/02-context-alignment Compare my chat with what the next agent saw.
+```
 
 **Codex**
 
-> $02-context-alignment Run a task. Put my original message next to what the background agent received. Show me every difference.
+```text
+$02-context-alignment Check the export against my request. Report gaps.
+```
 
-A message can look right in the chat and still reach the next agent as a summary. Compare the actual text on both sides of the handoff.
+Start with your dated messages or use [01 · Build Context](https://github.com/adrienbeyk/01-build-context) to collect them in one private file.
 
-Use [01-build-context](https://github.com/adrienbeyk/01-build-context) to collect the original requests first, or provide the dated messages directly.
+---
 
 [Adrien Beyk](https://adrienbeyk.substack.com/) · [Viventium AI](https://www.viventium.ai/)
